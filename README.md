@@ -41,10 +41,13 @@ shim, vendored byte for byte.
 
 ## Local result (offline replay of the kit dev dataset)
 
-Four non-overlapping 6-hour slices of the dev dataset, approximate offline
-port of the replay rules: −0.008, +0.000, +0.096, +1.402 SOL net PnL
-(22–24 round-trip coins each). The positive slices lean on a few strong
-coins; this is a local estimate, not a leaderboard rank.
+Kit `grade-local` on the dev window: **+0.627 SOL net PnL**, 30 round-trip
+coins, max drawdown 0.048, guardrails met; +0.147 SOL at 2x fees. The top 3
+coins made 80% of the gains (without them −0.35 SOL), and 5 stress
+surrogates of the dev window gave median −0.11 SOL (4 of 5 negative) — the
+dev score leans on its window's coins and is not a forecast. Four
+non-overlapping 6-hour slices of the dev dataset under an approximate
+offline port of the replay rules: −0.008, +0.000, +0.096, +1.402 SOL.
 
 ## License
 
